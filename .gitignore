@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 图片文件（不上传示例图片）
+picture/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.tiff
+!README.md
